@@ -73,3 +73,20 @@ Platform specific notes
   using [emscripten](https://emscripten.org/) and CLAPACK.
 - See [this post](https://gitlab.inria.fr/kaldi.web/kaldi-wasm/-/wikis/build_details.md)
   for a step-by-step description of the build process.
+
+Repository Tools
+----------------
+
+### View Recent Updates / 查看最近更新
+
+To view the latest commit history of the repository:
+
+```bash
+# View latest 10 commits / 查看最近10次提交
+./scripts/view_recent_updates.sh
+
+# View custom number of commits / 查看指定数量的提交
+./scripts/view_recent_updates.sh 20
+```
+
+See [scripts/VIEW_RECENT_UPDATES.md](scripts/VIEW_RECENT_UPDATES.md) for detailed usage instructions.
